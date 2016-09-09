@@ -8,7 +8,7 @@ This tutorial can be run either using hosted storage solutions on Bluemix (free 
 
 ### For the VM
 
-Install Virtualbox beforehand, and then you'll be given a USB stick with the box you need on it.
+[[VM Setup Instructions]]
 
 ### To Work On The Cloud
 
@@ -40,5 +40,5 @@ Sign up for a bluemix account http://www.ibm.com/cloud-computing/bluemix/
 
 [[Creating Views in CouchDB]]
 
-[[Build a Flexible CMS with CouchDB and PHP]]
+[Build a Flexible CMS with CouchDB and PHP](CMS)
 
