@@ -1,0 +1,32 @@
+# Connect to PostgreSQL on the VM
+
+On the VM, PostgreSQL uses the system users to manage its permissions, so first we need to become the `postgres` user, then run the `psql` command, like this:
+
+```
+sudo -u postgres psql
+```
+
+You'll need to set the password if you want to be able to log in using the pgadmin web tool (for demo purposes, I set mine to "password")
+
+```
+\password
+```
+
+## Import the Pagila Sample Dataset
+
+First create the database:
+
+`create database pagila;`
+
+Next, put the data in it from CLI (schema first, then data):
+
+```
+sudo -u postgres psql < /vagrant/sample-data/pagila-0.10.1/pagila-schema.sql
+sudo -u postgres psql < /vagrant/sample-data/pagila-0.10.1/pagila-insert-data.sql
+```
+
+
+## Other Resources
+
+See also: the [[PostgreSQL Cheatsheet]]
+
