@@ -12,7 +12,7 @@ This tutorial can be run either using hosted storage solutions on Bluemix (free 
 
 ### To Work On The Cloud
 
-Sign up for a bluemix account http://www.ibm.com/cloud-computing/bluemix/
+See the per-database instructions
 
 ### Per-Platform/Database Access Instructions and Tips
 
