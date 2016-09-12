@@ -34,9 +34,9 @@ See the per-database instructions
 
 [[Window Functions in PostgreSQL]]
 
-[[Sorted Sets with Redis]]
+[[Keys and Values with Redis]]
 
-[[Publish/Subscribe with Redis]]
+[[PubSub with Redis]]
 
 [[Creating Views in CouchDB]]
 
