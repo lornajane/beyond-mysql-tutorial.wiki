@@ -38,6 +38,8 @@ See the per-database instructions
 
 [[PubSub with Redis]]
 
+[[Working with CouchDB]]
+
 [[Creating Views in CouchDB]]
 
 [Build a Flexible CMS with CouchDB and PHP](CMS)
