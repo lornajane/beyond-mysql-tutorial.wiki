@@ -1,5 +1,67 @@
 Example solutions to the various exercises
 
+## PostgreSQL
+
+CTE for countries and cities:
+
+```sql
+WITH citylist as (select ci.city_id, ci.city, co.country from city ci inner join country co using (country_id))
+    select a.address, c.city, c.country from address a left join citylist c using (city_id);
+```
+
+Window Functions:
+
+
+```sql
+select title, length, rating from film order by title;
+```
+
+```sql
+select title, length, rating, count(*) over (partition by rating) as rating_count from film order by title;
+```
+
+```sql
+select title, length, rating, count(*) over (partition by rating) as rating_count, avg(length) over () avg_length_all, avg(length) over (partition by rating) as avg_length_rating from film order by avg_length_rating;
+```
+
+## Redis
+
+Run `redis-cli` from inside the VM
+
+```
+set counter 1
+
+keys *
+
+get counter
+```
+
+Working with the counter
+
+```
+set counter 1
+
+incr counter
+
+expire counter 15
+
+incr counter
+incr counter
+...
+incr counter
+```
+
+If you increment a value that isn't there (because it expired), Redis will just create the value and set it to 1.
+
+```
+zadd stuff 1 a
+zadd stuff 3 b
+zadd stuff 5 c
+zrevrange stuff 0 0
+zadd stuff 6 d
+zrevrange stuff 0 0
+```
+
 ## CouchDB
 
 Updating a record (fix the URL and rev yourself)
