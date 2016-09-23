@@ -1,5 +1,24 @@
 # VM Setup Instructions
 
-Install Virtualbox beforehand, and then you'll be given a USB stick with the box you need on it.
+Hopefully you already installed [Virtualbox](https://www.virtualbox.org/) (if not, do that quickly)
 
-My version comes up as `192.168.121.9`
+I've given you some USB sticks with a file on it.  Copy the file onto your machine.
+
+Then, run VirtualBox and go to `File -> Import Appliance`.  Choose the file you just copied and you should get a working virtual machine.
+
+## Port Forwards
+
+The machine forwards some ports on your local machine to ports on the remote machine.  These are:
+
+Host port | VM/Guest port | Info
+----------|---------------|----------
+2342 | 22 | SSH 
+8088 | 80 | Webserver (apache)
+8089 | 9000 | Fauxton's default port
+5959 | 5984 | CouchDB
+ 
+##  SSH Access
+
+To SSH in to the VM: `ssh -p 2342 ubuntu@localhost`, the password is `ubuntu`
+ 
+

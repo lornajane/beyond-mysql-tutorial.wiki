@@ -21,10 +21,15 @@ First create the database:
 Next, put the data in it from CLI (schema first, then data):
 
 ```
-sudo -u postgres psql pagila < /vagrant/sample-data/pagila-0.10.1/pagila-schema.sql
-sudo -u postgres psql pagila < /vagrant/sample-data/pagila-0.10.1/pagila-data.sql
+sudo -u postgres psql pagila < ~/sample-data/pagila-0.10.1/pagila-schema.sql
+sudo -u postgres psql pagila < ~/sample-data/pagila-0.10.1/pagila-data.sql
 ```
 
+## The PHPPGAdmin Web Interface
+
+Should be here (on your host machine): http://localhost:8088/phppgadmin
+
+Log in with `postgres` and whatever you set your password to.
 
 ## Other Resources
 
