@@ -1,5 +1,3 @@
-# PostgreSQL on the Cloud
-
 You will need an account at http://compose.com.  Sign in and then:
 
 * Choose "Create Deployment" and then pick "PostgreSQL" from the list

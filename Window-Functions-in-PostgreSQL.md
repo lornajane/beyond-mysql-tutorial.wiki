@@ -1,5 +1,3 @@
-# Window Functions in PostgreSQL
-
 Window functions allow us to calculate aggregate functions over different record sets and display them without "rolling up" the rows.
 
 1. Look at the `film` table and write a query that selects the film's title, length and rating, ordered by film title.

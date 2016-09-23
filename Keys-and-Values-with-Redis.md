@@ -1,6 +1,6 @@
-# Keys and Values with Redis
+Try these steps for working with Redis
 
-Let's start with a simple key and value.
+## Getting Started
 
 1. Connect to `redis-cli`
 
@@ -9,7 +9,7 @@ Let's start with a simple key and value.
 3. Get a list of all the keys in redis, and then the value of your `counter` key if it is listed.
 
 
- Next, let's look at expiry and incrementing
+## Increments and Expiry
 
 4. Set the counter to 1 again, and set it to expire in 15 seconds.
 
@@ -17,7 +17,8 @@ Let's start with a simple key and value.
 
 6. Keep incrementing the counter.  What happens when the key expires?
 
- Now try the sorted sets
+
+## Sorted Sets
 
 7. Create a sorted set, put three values in with different scores
 

@@ -1,5 +1,3 @@
-# Connect to PostgreSQL on the VM
-
 On the VM, PostgreSQL uses the system users to manage its permissions, so first we need to become the `postgres` user, then run the `psql` command, like this:
 
 ```

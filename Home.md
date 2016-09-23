@@ -10,10 +10,6 @@ This tutorial can be run either using hosted storage solutions on Bluemix (free 
 
 [[VM Setup Instructions]]
 
-### To Work On The Cloud
-
-See the per-database instructions
-
 ### Per-Platform/Database Access Instructions and Tips
 
 [[Connect to PostgreSQL on the VM]]
@@ -41,6 +37,4 @@ See the per-database instructions
 [[Working with CouchDB]]
 
 [[Creating Views in CouchDB]]
-
-[Build a Flexible CMS with CouchDB and PHP](CMS)
 

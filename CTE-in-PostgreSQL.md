@@ -1,8 +1,6 @@
-# Common Table Expressions in PostgreSQL
-
 For this example, we'll use the [pagila](https://www.postgresql.org/ftp/projects/pgFoundry/dbsamples/pagila/) sample dataset (an adaptation of the MySQL Sakila one).
 
-Get set up
+## Get set up
 
 1. Create a new database called Pagila and import the data into it
 
@@ -10,7 +8,7 @@ Get set up
 
   `sudo -u postgres psql pagila < /path/to/pagila-insert-data.sql`
 
-Let's write some SQL
+## Let's write some SQL
 
 2. Write a query which produces a list of city names and which country name they appear in
 

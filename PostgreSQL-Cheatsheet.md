@@ -1,5 +1,3 @@
-# Lorna's PostgreSQL Cheatsheet
-
 Check who you are logged in as `\conninfo`
 
 Show databases `select datname from pg_database`

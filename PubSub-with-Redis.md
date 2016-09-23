@@ -1,5 +1,3 @@
-# Pub/Sub with Redis
-
 Redis has an excellent publish/subscribe feature built in.
 
 1. Subscribe to multiple channels
