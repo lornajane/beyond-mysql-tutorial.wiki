@@ -94,3 +94,7 @@ function (doc) {
 ```
 
 `curl http://localhost:5984/animals/_design/summary/_view/weights?group_level=1`
+
+Replication (against installation on the host, command run from host)
+
+`url -X POST -H "Content-Type: application/json" http://localhost:5984/_replicate -d '{"source": "http://localhost:5959/animals", "target": "animals"}'`
